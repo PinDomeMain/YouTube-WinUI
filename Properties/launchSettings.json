@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "YouTube WinUI (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "YouTube WinUI (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
